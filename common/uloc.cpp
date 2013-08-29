@@ -151,7 +151,7 @@ static const char * const LANGUAGES[] = {
     "uz",  "vai", "ve",  "vi",  "vo",  "vot", "vun", "wa",  "wak",
     "wal", "war", "was", "wen", "wo",  "wuu", "xal", "xh",  "xog", "yao", "yap", "yav",
     "yi",  "yo",  "ypk", "yue", "za",  "zap", "zbl", "zen", "zh",  "znd",
-    "zu",  "zun", "zxx", "zza",
+    "zu",  "zun", "zxx", "zza", "zz",  /* Support for language pseudocode zz_ZZ */
 NULL,
     "in",  "iw",  "ji",  "jw",  "sh",    /* obsolete language codes */
 NULL
@@ -292,8 +292,8 @@ static const char * const LANGUAGES_3[] = {
     "wal", "war", "was", "wen", "wol", "wuu", "xal", "xho", "xog", "yao", "yap", "yav",
 /*  "yi",  "yo",  "ypk", "yue", "za",  "zap", "zbl", "zen", "zh",  "znd",    */
     "yid", "yor", "ypk", "yue", "zha", "zap", "zbl", "zen", "zho", "znd",
-/*  "zu",  "zun", "zxx", "zza",                                         */
-    "zul", "zun", "zxx", "zza",
+/*  "zu",  "zun", "zxx", "zza", "zz"                                         */
+    "zul", "zun", "zxx", "zza", "eng", /* Support for language pseudocode zz_ZZ */
 NULL,
 /*  "in",  "iw",  "ji",  "jw",  "sh",                          */
     "ind", "heb", "yid", "jaw", "srp",
@@ -354,7 +354,7 @@ static const char * const COUNTRIES[] = {
     "TK",  "TL",  "TM",  "TN",  "TO",  "TR",  "TT",  "TV",
     "TW",  "TZ",  "UA",  "UG",  "UM",  "US",  "UY",  "UZ",
     "VA",  "VC",  "VE",  "VG",  "VI",  "VN",  "VU",  "WF",
-    "WS",  "YE",  "YT",  "ZA",  "ZM",  "ZW",
+    "WS",  "YE",  "YT",  "ZA",  "ZM",  "ZW", "ZZ", /* Support for language pseudocode zz_ZZ */
 NULL,
     "FX",  "CS",  "RO",  "TP",  "YU",  "ZR",   /* obsolete country codes */
 NULL
@@ -440,8 +440,8 @@ static const char * const COUNTRIES_3[] = {
     "TWN", "TZA", "UKR", "UGA", "UMI", "USA", "URY", "UZB",
 /*  "VA",  "VC",  "VE",  "VG",  "VI",  "VN",  "VU",  "WF",     */
     "VAT", "VCT", "VEN", "VGB", "VIR", "VNM", "VUT", "WLF",
-/*  "WS",  "YE",  "YT",  "ZA",  "ZM",  "ZW",          */
-    "WSM", "YEM", "MYT", "ZAF", "ZMB", "ZWE",
+/*  "WS",  "YE",  "YT",  "ZA",  "ZM",  "ZW",  "ZZ"        */
+    "WSM", "YEM", "MYT", "ZAF", "ZMB", "ZWE", "USA",  /* Support for language pseudocode zz_ZZ */
 NULL,
 /*  "FX",  "CS",  "RO",  "TP",  "YU",  "ZR",   */
     "FXX", "SCG", "ROM", "TMP", "YUG", "ZAR",
