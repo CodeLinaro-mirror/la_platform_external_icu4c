@@ -201,9 +201,9 @@ fil{
                         "Lin",
                         "Lun",
                         "Mar",
-                        "Mye",
+                        "Miy",
                         "Huw",
-                        "Bye",
+                        "Biy",
                         "Sab",
                     }
                     short{
