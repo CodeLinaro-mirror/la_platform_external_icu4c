@@ -31,7 +31,8 @@ COLLATION_SYNTHETIC_ALIAS = de_.txt de__PHONEBOOK.txt es_.txt es__TRADITIONAL.tx
  iw_IL.txt mo.txt no.txt no_NO.txt pa_IN.txt\
  sh.txt sh_BA.txt sh_YU.txt sr_BA.txt sr_ME.txt\
  sr_RS.txt zh_.txt zh_CN.txt zh_HK.txt zh_MO.txt\
- zh_SG.txt zh_TW.txt zh_TW_STROKE.txt zh__PINYIN.txt
+ zh_SG.txt zh_TW.txt zh_TW_STROKE.txt zh__PINYIN.txt\
+ tl.txt tl_PH.txt
 
 
 # All aliases (to not be included under 'installed'), but not including root.
