@@ -262,8 +262,12 @@ coll/ta_IN.res
 coll/ta_LK.res
 coll/ta_MY.res
 coll/ta_SG.res
+coll/te.res
+coll/te_IN.res
 coll/th.res
 coll/th_TH.res
+coll/tl.res
+coll/tl_PH.res
 coll/tr.res
 coll/tr_TR.res
 coll/uk.res
@@ -415,6 +419,7 @@ curr/ta.res
 curr/ta_LK.res
 curr/ta_MY.res
 curr/ta_SG.res
+curr/te.res
 curr/th.res
 curr/th_TH.res
 curr/tl.res
@@ -525,6 +530,7 @@ lang/sv.res
 lang/sv_FI.res
 lang/sw.res
 lang/ta.res
+lang/te.res
 lang/th.res
 lang/th_TH.res
 lang/tl.res
@@ -633,6 +639,7 @@ region/sv.res
 region/sv_FI.res
 region/sw.res
 region/ta.res
+region/te.res
 region/th.res
 region/th_TH.res
 region/tl.res
@@ -806,6 +813,7 @@ zone/sw.res
 zone/ta.res
 zone/ta_MY.res
 zone/ta_SG.res
+zone/te.res
 zone/th.res
 zone/th_TH.res
 zone/tl.res
@@ -1083,6 +1091,8 @@ ta_IN.res
 ta_LK.res
 ta_MY.res
 ta_SG.res
+te.res
+te_IN.res
 th.res
 th_TH.res
 tl.res
