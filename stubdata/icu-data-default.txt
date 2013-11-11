@@ -266,6 +266,8 @@ coll/te.res
 coll/te_IN.res
 coll/th.res
 coll/th_TH.res
+coll/tl.res
+coll/tl_PH.res
 coll/tr.res
 coll/tr_TR.res
 coll/uk.res
